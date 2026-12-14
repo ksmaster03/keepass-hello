@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env*
+*.kdbx
+*.key
+*.keyx
+*.pem
+master.bin
+*.bin
+docs/*.png
